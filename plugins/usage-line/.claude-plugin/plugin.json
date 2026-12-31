@@ -1,0 +1,6 @@
+{
+  "name": "usage-line",
+  "description": "One compact line above the prompt: context, 5-hour limit and weekly limit, as numbers and progress bars",
+  "author": { "name": "hosseingt" },
+  "types": "./types/index.d.ts"
+}

@@ -16,6 +16,12 @@ Start a new session (or run `/reload-plugins`), then try `/starter:hello`.
 To get later changes: `/plugin marketplace update hosseingt`, then
 `claude plugin update starter@hosseingt` in a terminal.
 
+## Plugins
+
+- [`usage-line`](plugins/usage-line): context, 5-hour and weekly usage in one
+  line above the prompt.
+- `starter`: an example to copy.
+
 ## Add a plugin
 
 1. Copy `plugins/starter` to `plugins/<name>` and set `name` and `description`
