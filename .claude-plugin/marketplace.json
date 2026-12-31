@@ -7,6 +7,11 @@
       "name": "starter",
       "source": "./plugins/starter",
       "description": "Example plugin: confirms the marketplace works and serves as a template"
+    },
+    {
+      "name": "usage-line",
+      "source": "./plugins/usage-line",
+      "description": "One compact line above the prompt: context, 5-hour limit and weekly limit, as numbers and progress bars"
     }
   ]
 }
