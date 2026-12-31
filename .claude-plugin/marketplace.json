@@ -1,0 +1,12 @@
+{
+  "name": "hosseingt",
+  "description": "Personal marketplace of Claude plugins",
+  "owner": { "name": "hosseingt" },
+  "plugins": [
+    {
+      "name": "starter",
+      "source": "./plugins/starter",
+      "description": "Example plugin: confirms the marketplace works and serves as a template"
+    }
+  ]
+}
